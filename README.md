@@ -32,8 +32,9 @@ claude plugin details core@agent-core
 ```
 
 ```
-Skills (8)   atacar-card, base-externa, ci-local, economia-de-contexto,
-             entregar-trabalho, extrair-skill, fase, mapear-codigo
+Skills (9)   atacar-card, base-externa, ci-local, economia-de-contexto,
+             entregar-trabalho, extrair-skill, fase, mapear-codigo,
+             producao-containers
 Commands (8) baseline, core-doctor, core-externa, core-ferramentas, core-init,
              core-painel, core-setup, core-tracker
 Hooks (4)    PostToolUse, PreToolUse, Stop, SessionStart  (harness-only)
@@ -265,6 +266,7 @@ autorização, uma publicação, que é a semântica de "por PR e por card".
 | `ci-local` | Verificador que roda na máquina em segundos, em vez de esperar CI externo |
 | `atacar-card` | Do identificador à entrega: busca o card, conduz as seis fases, para no portão |
 | `base-externa` | Quando consultar base externa vale mais que ler direto, e o que nunca sobe |
+| `producao-containers` | Endurecer servidor com Swarm/Kubernetes sem derrubar acesso nem serviços; avaliar script de hardening de terceiros |
 
 ## Comandos
 
